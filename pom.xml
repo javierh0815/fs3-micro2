@@ -31,6 +31,7 @@
 		<sonar.organization>javierh0815</sonar.organization>
 		<sonar.coverage.jacoco.xmlReportPaths>${project.basedir}/target/site/jacoco/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
 		<sonar.coverage.exclusions>**/config/**,**/dto/**,**/model/**,**/entity/**,**/*Application.java</sonar.coverage.exclusions>
+		<sonar.cpd.exclusions>**/dto/**,**/model/**</sonar.cpd.exclusions>
 	</properties>
 	<dependencies>
 		<dependency>
